@@ -1,0 +1,13 @@
+
+body{
+    background-color: #201313;
+}
+p{
+    color: white;
+    /* border: solid; */
+    width:6%;
+    font-weight: bold;
+    font-size: 30px;
+    margin-left: 25px;
+    
+}
